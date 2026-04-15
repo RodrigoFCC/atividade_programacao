@@ -14,15 +14,11 @@ Este é um projeto de lista de tarefas desenvolvido com Vue 3 e Vite. Ele permit
    ```bash
    git clone <https://github.com/RodrigoFCC/atividade_programacao>
    ```
-3. Navegue até o diretório do projeto:
-   ```bash
-   cd <NOME_DO_DIRETORIO>
-   ```
-4. Inicie o servidor de desenvolvimento:
+3. Inicie o servidor de desenvolvimento:
    ```bash
    npm run dev
    ```
-6. Abra o navegador e acesse:
+4. Abra o navegador e acesse:
    ```
    http://localhost:5173/
    ```
