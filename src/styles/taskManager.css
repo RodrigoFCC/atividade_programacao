@@ -1,0 +1,96 @@
+.task-manager {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.task-columns {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.column {
+  flex: 1;
+  margin: 0 10px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.column:nth-child(1) {
+  background-color: #ffcccc; /* Vermelho */
+}
+
+.column:nth-child(2) {
+  background-color: #ffffcc; /* Amarelo */
+}
+
+.column:nth-child(3) {
+  background-color: #ccffcc; /* Verde */
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 5px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button {
+  color: black;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[data-destination="FAZER"] {
+  background-color: #ffcccb; /* Vermelho */
+}
+
+button[data-destination="FAZENDO"] {
+  background-color: #ffff99; /* Amarelo */
+}
+
+button[data-destination="FEITO"] {
+  background-color: #90ee90; /* Verde */
+}
+
+button[data-destination="FAZER"]:hover {
+  background-color: #ff9999;
+}
+
+button[data-destination="FAZENDO"]:hover {
+  background-color: #ffeb3b;
+}
+
+button[data-destination="FEITO"]:hover {
+  background-color: #66bb6a;
+}
+
+button + button {
+  margin-left: 10px;
+}
+
+form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px; /* Espaço entre o formulário e as listas */
+}
+
+form input {
+  margin-right: 10px; /* Espaço entre o input e o botão */
+}
